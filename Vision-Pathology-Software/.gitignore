@@ -1,0 +1,29 @@
+# Build & distribution artifacts
+build/
+dist/
+*.spec
+
+# Python cache & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Runtime / generated folders (never commit patient reports or logs)
+input/*
+output/*
+logs/*
+assets/*
+
+# Keep empty folder structure if desired
+!input/.gitkeep
+!output/.gitkeep
+!logs/.gitkeep
+
+# OS / editor clutter
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
